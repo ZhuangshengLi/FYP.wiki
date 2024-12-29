@@ -8,8 +8,8 @@ This section aims to provide a detailed overview of the _**underlying logic**_ a
 
 ### TMM (Trimmed Mean of M-values)
 
-* [calcNormFactors.TMM](11)
 * [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/The-explainations-of-the-source-codes-of-normalization-methods)
+* [calcNormFactors.TMM](11)
 
 ### DESeq2 Size Factor Normalization
 
