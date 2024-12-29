@@ -1,9 +1,5 @@
-**This page is to explain how the functions in these bio R packs works (Especially in getCountMatric.R)**
-
-
-***
 # egdeR::cpm()
-[Source Code](https://rdrr.io/bioc/edgeR/src/R/cpm.R)
+[Source Code](https://rdrr.io/bioc/edgeR/src/R/cpm.R)    
 
 ## 1. General cpm Function Entry
 ```
@@ -262,3 +258,4 @@ For each library:
 Where:
 - **count**: The read count for a specific gene.
 - **libsize**: The total number of reads for the corresponding sample.
+
