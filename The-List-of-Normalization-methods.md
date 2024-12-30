@@ -9,7 +9,7 @@ This section aims to provide a detailed overview of the _**underlying logic**_ a
 ### TMM (Trimmed Mean of M-values)
 
 * [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/egdeR::cpm())
-* [calcNormFactors.TMM](11)
+* [calcNormFactors.TMM](https://github.com/ZhuangshengLi/FYP/wiki/calcNormFactors.TMM)
 
 ### DESeq2 Size Factor Normalization
 
