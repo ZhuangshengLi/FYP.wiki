@@ -18,4 +18,4 @@ This section aims to provide a detailed overview of the _**underlying logic**_ a
 ### Upper Quartile Normalization
 
 * [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/egdeR::cpm())
-* [calcNormFactors.upperquartile](111)
+* [calcNormFactors.upperquartile](https://github.com/ZhuangshengLi/FYP/wiki/calcNormFactors.upperquartile)
