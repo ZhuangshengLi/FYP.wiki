@@ -13,7 +13,7 @@ This section aims to provide a detailed overview of the _**underlying logic**_ a
 
 ### DESeq2 Size Factor Normalization
 
-* [estimateSizeFactors](111)
+* [estimateSizeFactors](https://github.com/ZhuangshengLi/FYP/wiki/estimateSizeFactors)
 
 ### Upper Quartile Normalization
 
