@@ -47,7 +47,7 @@ $$\text{absE}_i = \frac{\log_2(\text{obs}_i / nO) + \log_2(\text{ref}_i / nR)}{2
 
 $$v_i = \frac{nO - \text{obs}_i}{nO \cdot \text{obs}_i} + \frac{nR - \text{ref}_i}{nR \cdot \text{ref}_i}$$
 
-**3. Filter Genes**
+**4. Filter Genes**
 ```
 fin <- is.finite(logR) & is.finite(absE) & (absE > Acutoff)
 logR <- logR[fin]
@@ -58,7 +58,7 @@ Exclude genes with:
 * Non-finite log-ratio or absolute expression values (Inf or NaN).
 * Absolute expression below the cutoff $\text{Acutoff}$.
 
-**4. Trim Extreme Values**
+**5. Trim Extreme Values**
 ```
 n <- length(logR)
 loL <- floor(n * logratioTrim) + 1
@@ -72,7 +72,7 @@ Trim extreme values based on:
 * `logratioTrim`: Removes extreme log-ratio values.
 * `sumTrim`: Removes extreme absolute expression values.
 
-**5. Compute Weighted Mean**
+**6. Compute Weighted Mean**
 ```
   f <- sum(logR[keep]/v[keep], na.rm=TRUE) / sum(1/v[keep], na.rm=TRUE)
 else
@@ -87,7 +87,7 @@ Unweighted Mean: If weighting is disabled, calculate a simple mean:
 
 $$f = \text{mean}(\text{logR}_{\text{keep}})$$
 
-**6. Return Normalization Factor**
+**7. Return Normalization Factor**
 ```
 if (is.na(f)) f <- 0
 2^f
