@@ -4,11 +4,11 @@ This section aims to provide a detailed overview of the _**underlying logic**_ a
 
 ### CPM (Counts Per Million)
 
-* [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/The-explainations-of-the-source-codes-of-normalization-methods)
+* [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/egdeR::cpm())
 
 ### TMM (Trimmed Mean of M-values)
 
-* [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/The-explainations-of-the-source-codes-of-normalization-methods)
+* [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/egdeR::cpm())
 * [calcNormFactors.TMM](11)
 
 ### DESeq2 Size Factor Normalization
@@ -17,5 +17,5 @@ This section aims to provide a detailed overview of the _**underlying logic**_ a
 
 ### Upper Quartile Normalization
 
-* [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/The-explainations-of-the-source-codes-of-normalization-methods)
+* [edgeR::cpm()](https://github.com/ZhuangshengLi/FYP/wiki/egdeR::cpm())
 * [calcNormFactors.upperquartile](111)
